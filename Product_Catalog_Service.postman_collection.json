@@ -1,0 +1,45 @@
+{
+  "info": {
+    "name": "Product Catalog Service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": { "method": "GET", "url": "{{base_url}}/health" }
+    },
+    {
+      "name": "Create Product",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/api/v1/products/",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Sample Product\", \"price\": 49.99, \"stock\": 100, \"sku\": \"SKU-001\"}"
+        }
+      }
+    },
+    {
+      "name": "List Products",
+      "request": { "method": "GET", "url": "{{base_url}}/api/v1/products/" }
+    },
+    {
+      "name": "Create Category",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/api/v1/categories/",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Electronics\", \"description\": \"All electronics\"}"
+        }
+      }
+    },
+    {
+      "name": "List Categories",
+      "request": { "method": "GET", "url": "{{base_url}}/api/v1/categories/" }
+    }
+  ],
+  "variable": [{ "key": "base_url", "value": "http://localhost:8000" }]
+}
