@@ -1,10 +1,10 @@
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 
-from src.product_catalog_svc.core.config import settings
-from src.product_catalog_svc.db.session import engine
-from src.product_catalog_svc.db.models import Base
-from src.product_catalog_svc.router import product, category
+from .core.config import settings
+from .db.session import engine
+from .db.models import Base
+from .router import product, category
 
 
 @asynccontextmanager

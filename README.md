@@ -48,11 +48,11 @@ product_catalog_svc/
 # Install dependencies
 poetry install
 
-# Run locally
-uvicorn src.product_catalog_svc.main:app --reload
+# Run locally with Poetry
+poetry run uvicorn src.product_catalog_svc.main:app --reload
 
 # Run tests
-pytest --cov=src tests/
+poetry run pytest --cov=src tests/
 
 # Run with Docker
 docker-compose up --build
